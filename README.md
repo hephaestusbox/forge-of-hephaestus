@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Missed-Call & New-Lead Instant Follow-Up](kits/missed-call-lead-followup/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with one-tap human approval.
 - [Vendor Invoice & Expense CSV Audit](kits/vendor-invoice-audit/) — `$0` Python 3 stdlib tool to catch duplicate charges, near-duplicates, silent vendor unit-price creep, and malformed rows.
 - [AR Aging & Late-Invoice Collections Triage](kits/ar-aging-triage/) — `$0` Python 3 stdlib tool to bucket open receivables, escalate broken promises to pay, exclude disputed invoices, quarantine malformed rows, and consolidate overdue invoices into one follow-up email draft per customer.
 - [Inventory Reorder Radar](kits/inventory-reorder-radar/) — `$0` Python 3 stdlib tool that turns an inventory and sales-velocity CSV into a prioritized reorder plan, an overstock and dead-stock cash list, and one consolidated purchase-order draft per supplier, while quarantining malformed rows.

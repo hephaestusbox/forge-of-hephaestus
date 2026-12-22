@@ -1,0 +1,137 @@
+{
+  "notice": "EXAMPLE / SYNTHETIC TEST DATA ONLY — Fictional business (Ridgeway Heating & Plumbing) and reserved 555-01xx / @example.test contacts.",
+  "business": {
+    "business_name": "Ridgeway Heating & Plumbing",
+    "callback_phone": "(503) 555-0190",
+    "booking_url": "https://ridgeway-example.test/book",
+    "hours_open": 8,
+    "hours_close": 18,
+    "hours_label": "Mon–Fri 8:00 AM – 6:00 PM",
+    "service_area_label": "Greater Metro (ZIPs 97201–97225)",
+    "service_zips": [
+      "97201",
+      "97202",
+      "97203",
+      "97204",
+      "97205",
+      "97206",
+      "97209",
+      "97210",
+      "97211",
+      "97212",
+      "97213",
+      "97214",
+      "97215",
+      "97217",
+      "97219",
+      "97220",
+      "97221",
+      "97222",
+      "97223",
+      "97224",
+      "97225"
+    ]
+  },
+  "leads": [
+    {
+      "id": "LEAD-01",
+      "source": "missed_call_voicemail",
+      "received_at": "2026-12-22T14:14:00",
+      "caller_name": "Sarah M.",
+      "phone": "(503) 555-0111",
+      "email": "",
+      "zip": "97214",
+      "message": "Hi, our AC stopped blowing cold air and it is 88 degrees inside. Please call me back as soon as you can."
+    },
+    {
+      "id": "LEAD-02",
+      "source": "web_form",
+      "received_at": "2026-12-22T14:19:00",
+      "caller_name": "David K.",
+      "phone": "(503) 555-0122",
+      "email": "david.k@example.test",
+      "zip": "97209",
+      "message": "Water heater is leaking onto the garage floor. I shut off the cold water valve but need someone today if possible."
+    },
+    {
+      "id": "LEAD-03",
+      "source": "missed_call_voicemail",
+      "received_at": "2026-12-22T14:25:00",
+      "caller_name": "Elena R.",
+      "phone": "(503) 555-0133",
+      "email": "",
+      "zip": "97212",
+      "message": "Hello, I smell rotten eggs near my basement furnace and I am not sure if it is a gas leak. Can someone check it?"
+    },
+    {
+      "id": "LEAD-04",
+      "source": "email_inquiry",
+      "received_at": "2026-12-22T14:32:00",
+      "caller_name": "Marcus T.",
+      "phone": "",
+      "email": "marcus.t@example.test",
+      "zip": "97219",
+      "message": "Looking for a rough ballpark price to replace our 16-year-old furnace with a new heat pump this spring. House is about 2,100 sq ft."
+    },
+    {
+      "id": "LEAD-05",
+      "source": "missed_call_no_voicemail",
+      "received_at": "2026-12-22T14:40:00",
+      "caller_name": "",
+      "phone": "(503) 555-0155",
+      "email": "",
+      "zip": "",
+      "message": ""
+    },
+    {
+      "id": "LEAD-06",
+      "source": "web_form",
+      "received_at": "2026-12-22T14:48:00",
+      "caller_name": "Brenda L.",
+      "phone": "(503) 555-0166",
+      "email": "brenda.l@example.test",
+      "zip": "97301",
+      "message": "Need a plumber to install a new kitchen garbage disposal at our home in 97301."
+    },
+    {
+      "id": "LEAD-07",
+      "source": "email_inquiry",
+      "received_at": "2026-12-22T14:52:00",
+      "caller_name": "Alex from RankBoost",
+      "phone": "",
+      "email": "alex@rankboost-vendor.example.test",
+      "zip": "",
+      "message": "Quick service inquiry about your website: we can get Ridgeway Heating to the first page of Google with guaranteed SEO backlinks and lead generation."
+    },
+    {
+      "id": "LEAD-08",
+      "source": "missed_call_voicemail",
+      "received_at": "2026-12-22T14:26:00",
+      "caller_name": "Sarah M.",
+      "phone": "(503) 555-0111",
+      "email": "",
+      "zip": "97214",
+      "message": "Hi again, just calling back in case my first voicemail did not go through. Still hoping for a callback about our AC."
+    },
+    {
+      "id": "LEAD-09",
+      "source": "web_form",
+      "received_at": "2026-12-22T21:40:00",
+      "caller_name": "Priya N.",
+      "phone": "(503) 555-0188",
+      "email": "priya.n@example.test",
+      "zip": "97205",
+      "message": "Our bathroom sink has a slow drip. No rush, just hoping to schedule a visit sometime later this week."
+    },
+    {
+      "id": "LEAD-10",
+      "source": "web_form",
+      "received_at": "2026-12-22T15:05:00",
+      "caller_name": "John D.",
+      "phone": "",
+      "email": "john.doe@gmial",
+      "zip": "97211",
+      "message": "Thermostat screen went blank this afternoon, please email me when you have an opening."
+    }
+  ]
+}
