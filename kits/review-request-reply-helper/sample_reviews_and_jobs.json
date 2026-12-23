@@ -1,0 +1,157 @@
+{
+  "notice": "EXAMPLE / SYNTHETIC TEST DATA ONLY — Fictional business (Cedar Creek Family Dental) and reserved 555-01xx / @example.test contacts. No real patients.",
+  "business": {
+    "business_name": "Cedar Creek Family Dental",
+    "industry": "dental",
+    "industry_privacy_note": "Healthcare/dental: never confirm or deny that anyone is a patient, and never repeat treatment, billing, insurance, or claim details in a public reply.",
+    "google_review_link": "https://g.page/r/cedar-creek-example.test/review",
+    "resolution_phone": "(503) 555-0190",
+    "resolution_email": "office-manager@cedarcreek-example.test",
+    "staff_names": [
+      "Maya",
+      "Dr. Alvarez",
+      "Dr. Okafor"
+    ],
+    "complaint_keywords": [
+      "pain",
+      "hurt",
+      "billing",
+      "bill",
+      "overcharged",
+      "complaint",
+      "unhappy",
+      "upset",
+      "disappointed",
+      "rude"
+    ],
+    "unrelated_service_terms": [
+      "oil change",
+      "bumper",
+      "car wash",
+      "tires",
+      "transmission",
+      "pizza",
+      "delivery driver",
+      "haircut",
+      "brake pads"
+    ]
+  },
+  "items": [
+    {
+      "id": "ITEM-01",
+      "type": "completed_visit",
+      "customer_name": "Jordan P.",
+      "phone": "(503) 555-0101",
+      "email": "jordan.p@example.test",
+      "visit_note": "Routine 6-month cleaning with hygienist Maya. Left smiling and said everything was great.",
+      "visit_status": "completed",
+      "unresolved_complaint": false,
+      "opted_out": false,
+      "reviewed_recently": false
+    },
+    {
+      "id": "ITEM-02",
+      "type": "completed_visit",
+      "customer_name": "Sam R.",
+      "phone": "(503) 555-0102",
+      "email": "sam.r@example.test",
+      "visit_note": "Came in same day for an emergency cracked molar, Dr. Okafor fixed it by lunch. Very grateful and relieved.",
+      "visit_status": "completed",
+      "unresolved_complaint": false,
+      "opted_out": false,
+      "reviewed_recently": false
+    },
+    {
+      "id": "ITEM-03",
+      "type": "completed_visit",
+      "customer_name": "Taylor B.",
+      "phone": "(503) 555-0103",
+      "email": "taylor.b@example.test",
+      "visit_note": "Filling placed. Called front desk afterward saying the tooth still hurts and they were confused about the bill.",
+      "visit_status": "completed",
+      "unresolved_complaint": true,
+      "opted_out": false,
+      "reviewed_recently": false
+    },
+    {
+      "id": "ITEM-04",
+      "type": "completed_visit",
+      "customer_name": "Morgan L.",
+      "phone": "(503) 555-0104",
+      "email": "morgan.l@example.test",
+      "visit_note": "Routine cleaning. Mentioned they already left us a Google review last month and asked not to get review texts.",
+      "visit_status": "completed",
+      "unresolved_complaint": false,
+      "opted_out": true,
+      "reviewed_recently": true
+    },
+    {
+      "id": "ITEM-05",
+      "type": "completed_visit",
+      "customer_name": "Casey D.",
+      "phone": "",
+      "email": "casey.d@@example",
+      "visit_note": "Routine cleaning, went well.",
+      "visit_status": "completed",
+      "unresolved_complaint": false,
+      "opted_out": false,
+      "reviewed_recently": false
+    },
+    {
+      "id": "ITEM-06",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Avery K.",
+      "stars": 5,
+      "review_text": "Maya was amazing! My cleaning was completely painless and she explained every step. The whole office is so welcoming."
+    },
+    {
+      "id": "ITEM-07",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Riley C.",
+      "stars": 4,
+      "review_text": "Great staff and a smooth visit, but parking was tight on a busy afternoon."
+    },
+    {
+      "id": "ITEM-08",
+      "type": "incoming_review",
+      "source": "yelp",
+      "reviewer_name": "Quinn M.",
+      "stars": 3,
+      "review_text": "Friendly dentist, but I had a 30-minute wait past my appointment time."
+    },
+    {
+      "id": "ITEM-09",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Drew S.",
+      "stars": 1,
+      "review_text": "Waited forever and then got a confusing bill. Very frustrating experience. Won't be back."
+    },
+    {
+      "id": "ITEM-10",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Jamie T.",
+      "stars": 1,
+      "review_text": "Terrible. My root canal on tooth #14 was rushed and my insurance claim #88412 still hasn't been handled."
+    },
+    {
+      "id": "ITEM-11",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Pat H.",
+      "stars": 1,
+      "review_text": "They chipped my tooth and injured my jaw. I'm calling my lawyer."
+    },
+    {
+      "id": "ITEM-12",
+      "type": "incoming_review",
+      "source": "google",
+      "reviewer_name": "Chris N.",
+      "stars": 1,
+      "review_text": "Worst oil change ever, scratched my bumper and overcharged me. Never again."
+    }
+  ]
+}
