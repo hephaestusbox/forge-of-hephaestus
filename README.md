@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Plain Price List -> Quote Draft Helper](kits/price-list-quote-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline price-list guardrail verifier, strictly draft-only with human approval.
 - [Google Review Request & Reply Helper](kits/review-request-reply-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline privacy/no-gating verifier, strictly draft-only with human approval.
 - [Missed-Call & New-Lead Instant Follow-Up](kits/missed-call-lead-followup/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with one-tap human approval.
 - [Vendor Invoice & Expense CSV Audit](kits/vendor-invoice-audit/) — `$0` Python 3 stdlib tool to catch duplicate charges, near-duplicates, silent vendor unit-price creep, and malformed rows.
