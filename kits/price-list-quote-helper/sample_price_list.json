@@ -1,0 +1,194 @@
+{
+  "_note": "SYNTHETIC / EXAMPLE TEST DATA — fictional business (Oakridge Handyman & Home Care). Replace with your own business details and prices.",
+  "business": {
+    "name": "Oakridge Handyman & Home Care",
+    "owner_signoff": "Sam, Oakridge Handyman & Home Care",
+    "phone": "(503) 555-0148",
+    "email": "estimates@oakridge-example.test",
+    "service_area_label": "Oakridge & nearby neighborhoods",
+    "max_service_miles": 15,
+    "minimum_trip_fee": 95,
+    "quote_valid_days": 14,
+    "estimate_disclaimer": "This is an estimate based on your description — we confirm the exact total on-site before starting any work."
+  },
+  "services": [
+    {
+      "id": "gutter_cleaning_1story",
+      "name": "Gutter Cleaning (1-story home)",
+      "min_price": 150,
+      "max_price": 185,
+      "unit": "job",
+      "includes": "Clear debris, flush downspouts, bag yard waste",
+      "notes": "Single-story roof lines only"
+    },
+    {
+      "id": "gutter_cleaning_2story",
+      "name": "Gutter Cleaning (2-story home)",
+      "min_price": 225,
+      "max_price": 275,
+      "unit": "job",
+      "includes": "Clear debris, flush downspouts, bag yard waste",
+      "notes": "Standard 2-story access; 3-story roofs are out of scope"
+    },
+    {
+      "id": "pressure_wash_driveway_2car",
+      "name": "Driveway Pressure Wash (2-car)",
+      "min_price": 150,
+      "max_price": 150,
+      "unit": "job",
+      "includes": "Surface-clean standard 2-car concrete driveway",
+      "notes": "Customer provides outdoor water spigot"
+    },
+    {
+      "id": "pressure_wash_driveway_3car",
+      "name": "Driveway Pressure Wash (3-car)",
+      "min_price": 210,
+      "max_price": 210,
+      "unit": "job",
+      "includes": "Surface-clean standard 3-car concrete driveway",
+      "notes": "Customer provides outdoor water spigot"
+    },
+    {
+      "id": "drywall_patch_small",
+      "name": "Small Drywall Patch (up to 6 inches)",
+      "min_price": 110,
+      "max_price": 110,
+      "unit": "patch",
+      "includes": "Patch, tape, mud, sand, and prime (customer supplies paint)",
+      "notes": "Per patch; larger holes require on-site estimate"
+    },
+    {
+      "id": "tv_mount_standard",
+      "name": "Standard TV Mounting (up to 65\", drywall studs)",
+      "min_price": 125,
+      "max_price": 125,
+      "unit": "tv",
+      "includes": "Mount customer-supplied bracket into standard drywall studs",
+      "notes": "Brick, stone, fireplace, or >65\" TVs require on-site check"
+    },
+    {
+      "id": "ceiling_fan_swap",
+      "name": "Ceiling Fan Swap (existing wired box, 8–9 ft ceiling)",
+      "min_price": 140,
+      "max_price": 140,
+      "unit": "fan",
+      "includes": "Remove old fan/fixture and install customer-supplied fan on existing fan-rated box",
+      "notes": "Ceilings over 10 ft or vaulted ceilings require on-site check"
+    },
+    {
+      "id": "fence_gate_repair",
+      "name": "Wood Fence Gate Alignment / Latch Fix",
+      "min_price": 115,
+      "max_price": 160,
+      "unit": "gate",
+      "includes": "Re-hang sagging gate, adjust hinges, or replace standard latch",
+      "notes": "Full fence replacement requires on-site estimate"
+    },
+    {
+      "id": "caulking_tub",
+      "name": "Bathtub / Shower Re-Caulking",
+      "min_price": 85,
+      "max_price": 85,
+      "unit": "tub",
+      "includes": "Remove old caulk, clean seam, apply mildew-resistant silicone",
+      "notes": "Subject to $95 minimum service visit if booked alone"
+    }
+  ],
+  "out_of_scope_rules": [
+    {
+      "id": "electrical_panel",
+      "keywords": [
+        "breaker box",
+        "electrical panel",
+        "rewire",
+        "new circuit",
+        "240v",
+        "main panel"
+      ],
+      "specialist": "a licensed electrician",
+      "reason": "Major electrical and panel work requires a licensed electrician."
+    },
+    {
+      "id": "roof_3story",
+      "keywords": [
+        "roof replacement",
+        "replace roof",
+        "3-story roof",
+        "three-story roof",
+        "3 story roof"
+      ],
+      "specialist": "a licensed roofing contractor",
+      "reason": "Full roof replacement and 3-story roofs are outside our safety limits."
+    },
+    {
+      "id": "gas_or_sewer",
+      "keywords": [
+        "gas line",
+        "main sewer",
+        "sewer line"
+      ],
+      "specialist": "a licensed plumber or utility specialist",
+      "reason": "Gas and main sewer line work requires a licensed plumbing specialist."
+    },
+    {
+      "id": "power_line_tree",
+      "keywords": [
+        "power line",
+        "power lines"
+      ],
+      "specialist": "a certified arborist or your utility company",
+      "reason": "Tree work near power lines requires utility-certified crews."
+    },
+    {
+      "id": "hazmat",
+      "keywords": [
+        "asbestos",
+        "black mold"
+      ],
+      "specialist": "a certified remediation specialist",
+      "reason": "Asbestos and mold remediation require certified specialists."
+    }
+  ],
+  "onsite_check_rules": [
+    {
+      "id": "specialty_tv_mount",
+      "keywords": [
+        "stone fireplace",
+        "brick fireplace",
+        "above a fireplace",
+        "above fireplace",
+        "brick wall",
+        "stone wall",
+        "75-inch",
+        "75 inch",
+        "85-inch",
+        "85 inch"
+      ],
+      "reason": "Mounting on brick/stone, above a fireplace, or TVs over 65 inches requires an on-site check first."
+    },
+    {
+      "id": "high_ceiling",
+      "keywords": [
+        "vaulted ceiling",
+        "high ceiling",
+        "12 ft",
+        "14 ft",
+        "16 ft",
+        "12-foot",
+        "14-foot"
+      ],
+      "reason": "Ceilings over 10 feet require special ladder setup and an on-site check."
+    },
+    {
+      "id": "structural_damage",
+      "keywords": [
+        "water damage",
+        "rotted subfloor",
+        "sagging beam",
+        "full fence replacement",
+        "entire fence"
+      ],
+      "reason": "Structural, water-damage, or full-replacement jobs require an on-site estimate."
+    }
+  ]
+}
