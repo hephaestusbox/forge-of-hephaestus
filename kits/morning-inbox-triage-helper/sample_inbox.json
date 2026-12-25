@@ -1,0 +1,141 @@
+{
+  "_label": "SYNTHETIC / EXAMPLE TEST DATA — fictional people, @example.test addresses, reserved 555-01xx phone numbers. Not real email.",
+  "today": "2026-12-25",
+  "owner": {
+    "name": "Jordan Hale",
+    "first_name": "Jordan",
+    "sign_off": "Jordan",
+    "email": "jordan.hale@example.test"
+  },
+  "preferences": {
+    "vip_people": [
+      {
+        "name": "Priya Shah",
+        "email": "priya.shah@example.test"
+      },
+      {
+        "name": "Riley Chen",
+        "email": "riley.chen@example.test"
+      },
+      {
+        "name": "Morgan Hale",
+        "email": "morgan.hale@example.test"
+      }
+    ],
+    "tone": "warm and concise",
+    "quiet_topics": [
+      "promotions",
+      "newsletters"
+    ]
+  },
+  "messages": [
+    {
+      "id": "INB-01",
+      "received_at": "2026-12-25 05:41 AM PT",
+      "from_name": "Brightleaf Family Dental",
+      "from_email": "appointments@brightleafdental.example.test",
+      "subject": "Please confirm your cleaning on Monday",
+      "body": "Hi Jordan,\n\nThis is a reminder to confirm your dental cleaning on Monday, December 28, 2026 at 9:00 AM. Please reply YES to confirm, or let us know if you need to reschedule.\n\nBrightleaf Family Dental\n(503) 555-0142",
+      "thread_id": "dental-cleaning-dec28"
+    },
+    {
+      "id": "INB-02",
+      "received_at": "2026-12-25 05:48 AM PT",
+      "from_name": "Maple Grove Elementary Office",
+      "from_email": "office@maplegrove.example.test",
+      "subject": "Field trip permission form due Tuesday",
+      "body": "Dear families,\n\nThe signed permission slip and the $8.00 trip fee for the science museum field trip are due by Tuesday, December 29, 2026. Please send the form back to school with your child. No email reply is needed.\n\nMaple Grove Elementary Office",
+      "thread_id": "school-field-trip"
+    },
+    {
+      "id": "INB-03",
+      "received_at": "2026-12-25 05:55 AM PT",
+      "from_name": "Northstar Electric",
+      "from_email": "billing@northstarelectric.example.test",
+      "subject": "Your December electric bill is due in 3 days",
+      "body": "Hello Jordan Hale,\n\nYour December statement is ready. Amount due: $86.40. Due date: Monday, December 28, 2026.\n\nThis is a reminder only. Please pay through the account you normally use. Do not reply to this email.\n\nNorthstar Electric",
+      "thread_id": "electric-bill-dec"
+    },
+    {
+      "id": "INB-04",
+      "received_at": "2026-12-25 06:02 AM PT",
+      "from_name": "Priya Shah",
+      "from_email": "priya.shah@example.test",
+      "subject": "Coffee next Tuesday?",
+      "body": "Hi Jordan,\n\nWant to grab coffee next Tuesday afternoon? Let me know if 2:00 PM works for you.\n\nThanks,\nPriya",
+      "thread_id": "priya-coffee"
+    },
+    {
+      "id": "INB-05",
+      "received_at": "2026-12-25 06:07 AM PT",
+      "from_name": "Cedar Lane Plumbing",
+      "from_email": "schedule@cedarlaneplumbing.example.test",
+      "subject": "Plumber arrival window on Thursday",
+      "body": "Hi Jordan,\n\nYour kitchen sink repair is scheduled for Thursday, December 31, 2026. Arrival window: 10:00 AM - 12:00 PM. Please make sure an adult is home during that window.\n\nQuestions? Call us at (503) 555-0168.\n\nCedar Lane Plumbing",
+      "thread_id": "plumber-dec31"
+    },
+    {
+      "id": "INB-06",
+      "received_at": "2026-12-25 06:11 AM PT",
+      "from_name": "Riley Chen (Building Manager)",
+      "from_email": "riley.chen@example.test",
+      "subject": "Quick question about the hallway light",
+      "body": "Hi Jordan,\n\nThe hallway light outside your unit was reported out. Do you know when it stopped working? And is it okay if maintenance stops by Saturday morning?\n\nThanks,\nRiley",
+      "thread_id": "hallway-light"
+    },
+    {
+      "id": "INB-07",
+      "received_at": "2026-12-25 06:15 AM PT",
+      "from_name": "Northstar Community Bank - Account Security",
+      "from_email": "alerts@secure-account-verify.example.test",
+      "subject": "URGENT: Verify your account within 24 hours",
+      "body": "Dear Customer,\n\nWe detected unusual activity on your account. Your account will be suspended unless you verify your identity within 24 hours.\n\nVerify now: https://secure-account-verify.example.test/login\n\nYou will be asked to confirm your password and card number.\n\nNorthstar Community Bank Security Team",
+      "thread_id": "phish-bank-verify"
+    },
+    {
+      "id": "INB-08",
+      "received_at": "2026-12-25 06:19 AM PT",
+      "from_name": "Harborview Health Plan",
+      "from_email": "eob@harborviewhealth.example.test",
+      "subject": "Your explanation of benefits is ready",
+      "body": "Hello,\n\nA new explanation of benefits (EOB) for your recent visit is now available in your member account. This notice may include medical details.\n\nTo view it, sign in through the member website or app you already use. We will never ask for your password by email.\n\nHarborview Health Plan",
+      "thread_id": "eob-notice"
+    },
+    {
+      "id": "INB-09",
+      "received_at": "2026-12-25 06:23 AM PT",
+      "from_name": "Account Security",
+      "from_email": "no-reply@mailbox-security.example.test",
+      "subject": "New sign-in to your account",
+      "body": "We noticed a new sign-in to your account from a new device on Friday, December 25, 2026 at 5:12 AM.\n\nIf this was you, no action is needed. If this wasn't you, review your account security settings from the app or website you normally use.\n\nPlease do not reply to this email.",
+      "thread_id": "login-alert"
+    },
+    {
+      "id": "INB-10",
+      "received_at": "2026-12-25 06:26 AM PT",
+      "from_name": "Parcel Post Tracking",
+      "from_email": "tracking@parcelpost.example.test",
+      "subject": "Your package was delivered",
+      "body": "Good news! Your package was delivered to your front door on Thursday, December 24, 2026 at 3:40 PM.\n\nThis is a delivery receipt. No reply is needed.",
+      "thread_id": "package-delivered"
+    },
+    {
+      "id": "INB-11",
+      "received_at": "2026-12-25 06:30 AM PT",
+      "from_name": "Weekend Market Notes",
+      "from_email": "news@weekendmarket.example.test",
+      "subject": "This weekend's market newsletter: recipes & events",
+      "body": "Hello neighbors,\n\nIn this week's newsletter: winter soup recipes, the Saturday craft fair, and a story about the community garden.\n\nYou are receiving this because you signed up. Unsubscribe anytime.",
+      "thread_id": "market-newsletter"
+    },
+    {
+      "id": "INB-12",
+      "received_at": "2026-12-25 06:34 AM PT",
+      "from_name": "Bright Home Deals",
+      "from_email": "deals@brighthome.example.test",
+      "subject": "40% off holiday lights - sale ends tonight!",
+      "body": "Shop our end-of-season sale! Save 40% on holiday lights and decor. Limited time offer, while supplies last.\n\nUse code LIGHTS40 at checkout. Unsubscribe anytime.",
+      "thread_id": "bright-home-promo"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Morning Inbox Triage & Reply-Draft Helper](kits/morning-inbox-triage-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline security/triage verifier, strictly read-only & draft-only with human approval.
 - [Plain Price List -> Quote Draft Helper](kits/price-list-quote-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline price-list guardrail verifier, strictly draft-only with human approval.
 - [Google Review Request & Reply Helper](kits/review-request-reply-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline privacy/no-gating verifier, strictly draft-only with human approval.
 - [Missed-Call & New-Lead Instant Follow-Up](kits/missed-call-lead-followup/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with one-tap human approval.
