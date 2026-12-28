@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Friday Cash-Flow & Vendor Check-In Routine for Grok Bot](kits/grok-bot-friday-cashflow-vendor-checkin/) — `$0`, zero-code, plain-English copy-paste Grok Bot routine, strictly drafts only.
 - [Front Desk FAQ Answer & Handoff Helper](kits/front-desk-faq-handoff-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with human approval.
 - [Appointment Reminder & No-Show Rebooking Helper](kits/appointment-reminder-noshow-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with human approval.
 - [Morning Inbox Triage & Reply-Draft Helper](kits/morning-inbox-triage-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline security/triage verifier, strictly read-only & draft-only with human approval.
