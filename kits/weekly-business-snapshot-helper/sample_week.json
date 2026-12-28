@@ -1,0 +1,329 @@
+{
+  "label": "Example Test Data",
+  "business": {
+    "name": "Alder Creek Landscaping",
+    "phone": "(555) 010-0100",
+    "email": "hello@aldercreek.example.com",
+    "sign_off": "- Alder Creek Landscaping"
+  },
+  "week_start": "2026-12-14",
+  "as_of": "2026-12-18",
+  "expenses": [
+    {
+      "id": "E01",
+      "date": "2026-12-14",
+      "vendor": "  Home Depot  ",
+      "amount": "$186.40",
+      "description": "mulch and soil",
+      "has_receipt": true
+    },
+    {
+      "id": "E02",
+      "date": "2026-12-14",
+      "vendor": "Shell",
+      "amount": "62.15",
+      "description": "truck fuel",
+      "has_receipt": true
+    },
+    {
+      "id": "E03",
+      "date": "2026-12-14",
+      "vendor": "Harbor Freight",
+      "amount": "129.99",
+      "description": "string trimmer",
+      "has_receipt": false
+    },
+    {
+      "id": "E04",
+      "date": "2026-12-15",
+      "vendor": "Google Workspace",
+      "amount": "14.00",
+      "description": "business email subscription",
+      "has_receipt": true
+    },
+    {
+      "id": "E05",
+      "date": "2026-12-15",
+      "vendor": "Facebook Ads",
+      "amount": "75.00",
+      "description": "local ads",
+      "has_receipt": false
+    },
+    {
+      "id": "E06",
+      "date": "2026-12-15",
+      "vendor": "Subway",
+      "amount": "38.50",
+      "description": "crew lunch",
+      "has_receipt": true
+    },
+    {
+      "id": "E07",
+      "date": "2026-12-14",
+      "vendor": "home   depot",
+      "amount": "186.40",
+      "description": "mulch and soil",
+      "has_receipt": true
+    },
+    {
+      "id": "E08",
+      "date": "2026-12-16",
+      "vendor": "Home Depot",
+      "amount": "-40.00",
+      "description": "returned unused mulch",
+      "has_receipt": true,
+      "refund_of": "E01"
+    },
+    {
+      "id": "E09",
+      "date": "2026-12-16",
+      "vendor": "Netflix",
+      "amount": "17.99",
+      "description": "family movie subscription",
+      "has_receipt": true,
+      "personal": true
+    },
+    {
+      "id": "E10",
+      "date": "2026-12-16",
+      "vendor": "Blue Heron Trading",
+      "amount": "48.25",
+      "description": "purchase, no details",
+      "has_receipt": true
+    },
+    {
+      "id": "E11",
+      "date": "2026-12-17",
+      "vendor": "CHEVRON",
+      "amount": "$54.30",
+      "description": "truck gas",
+      "has_receipt": true
+    },
+    {
+      "id": "E12",
+      "date": "2026-12-17",
+      "vendor": "Lowe's",
+      "amount": "92.10",
+      "description": "shrubs",
+      "has_receipt": true
+    },
+    {
+      "id": "E13",
+      "date": "2026-12-17",
+      "vendor": "Vistaprint",
+      "amount": "64.00",
+      "description": "flyers",
+      "has_receipt": true
+    },
+    {
+      "id": "E14",
+      "date": "2026-12-18",
+      "vendor": "Target",
+      "amount": "33.18",
+      "description": "personal birthday gift",
+      "has_receipt": true
+    },
+    {
+      "id": "E15",
+      "date": "2026-12-18",
+      "vendor": "Subway",
+      "amount": "22.00",
+      "description": "crew lunch",
+      "has_receipt": false
+    },
+    {
+      "id": "E16",
+      "date": "2026-12-18",
+      "vendor": "QuickBooks",
+      "amount": "35.00",
+      "description": "bookkeeping software",
+      "has_receipt": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J01",
+      "date": "2026-12-14",
+      "customer": "Alice Morgan",
+      "service": "Weekly mowing",
+      "status": "completed",
+      "invoice_amount": "450.00",
+      "amount_paid": "450.00",
+      "due_date": "2026-12-14",
+      "phone": "(555) 010-1001",
+      "email": "alice.morgan@example.com"
+    },
+    {
+      "id": "J02",
+      "date": "2026-12-14",
+      "customer": "Ben Carter",
+      "service": "Hedge trimming",
+      "status": "completed",
+      "invoice_amount": "320.00",
+      "amount_paid": "320.00",
+      "due_date": "2026-12-14",
+      "phone": "(555) 010-1002",
+      "email": "ben.carter@example.com"
+    },
+    {
+      "id": "J03",
+      "date": "2026-12-15",
+      "customer": "Clara Diaz",
+      "service": "Mulch install",
+      "status": "completed",
+      "invoice_amount": "1200.00",
+      "amount_paid": "1200.00",
+      "due_date": "2026-12-15",
+      "phone": "(555) 010-1003",
+      "email": "clara.diaz@example.com"
+    },
+    {
+      "id": "J04",
+      "date": "2026-12-15",
+      "customer": "Derek Shaw",
+      "service": "Leaf cleanup",
+      "status": "completed",
+      "invoice_amount": "680.00",
+      "amount_paid": "0.00",
+      "due_date": "2026-12-16",
+      "phone": "(555) 010-1004",
+      "email": "derek.shaw@example.com"
+    },
+    {
+      "id": "J05",
+      "date": "2026-12-16",
+      "customer": "Elena Ruiz",
+      "service": "Patio cleanup",
+      "status": "completed",
+      "invoice_amount": "950.00",
+      "amount_paid": "400.00",
+      "due_date": "2026-12-17",
+      "phone": "(555) 010-1005",
+      "email": "elena.ruiz@example.com"
+    },
+    {
+      "id": "J06",
+      "date": "2026-12-16",
+      "customer": "Frank Lee",
+      "service": "Winter pruning",
+      "status": "completed",
+      "invoice_amount": "540.00",
+      "amount_paid": "540.00",
+      "due_date": "2026-12-16",
+      "phone": "(555) 010-1006",
+      "email": "frank.lee@example.com"
+    },
+    {
+      "id": "J07",
+      "date": "2026-12-17",
+      "customer": "Grace Kim",
+      "service": "Sod repair",
+      "status": "completed",
+      "invoice_amount": "800.00",
+      "amount_paid": "0.00",
+      "due_date": "2026-12-28",
+      "phone": "(555) 010-1007",
+      "email": "grace.kim@example.com"
+    },
+    {
+      "id": "J08",
+      "date": "2026-12-18",
+      "customer": "Henry Cole",
+      "service": "Yard cleanup",
+      "status": "completed",
+      "invoice_amount": "360.00",
+      "amount_paid": "0.00",
+      "due_date": "2026-12-17",
+      "phone": "(555) 010-1008",
+      "email": "henry.cole@example.com",
+      "do_not_contact": true
+    }
+  ],
+  "activity": [
+    {
+      "id": "A01",
+      "date": "2026-12-14",
+      "type": "call",
+      "status": "answered",
+      "name": "Ivy Brooks",
+      "phone": "(555) 010-0201"
+    },
+    {
+      "id": "A02",
+      "date": "2026-12-14",
+      "type": "booking",
+      "status": "booked",
+      "name": "Ivy Brooks",
+      "phone": "(555) 010-0201"
+    },
+    {
+      "id": "A03",
+      "date": "2026-12-15",
+      "type": "call",
+      "status": "missed",
+      "name": "Jack Nolan",
+      "phone": "(555) 010-0202"
+    },
+    {
+      "id": "A04",
+      "date": "2026-12-16",
+      "type": "call",
+      "status": "answered",
+      "name": "Kara West",
+      "phone": "(555) 010-0203"
+    },
+    {
+      "id": "A05",
+      "date": "2026-12-17",
+      "type": "booking",
+      "status": "booked",
+      "name": "Kara West",
+      "phone": "(555) 010-0203"
+    },
+    {
+      "id": "A06",
+      "date": "2026-12-18",
+      "type": "booking",
+      "status": "cancelled",
+      "name": "Liam Ford",
+      "phone": "(555) 010-0204"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "R01",
+      "date": "2026-12-15",
+      "name": "Alice Morgan",
+      "rating": 5,
+      "text": "The crew was on time and the yard looks great."
+    },
+    {
+      "id": "R02",
+      "date": "2026-12-16",
+      "name": "Ben Carter",
+      "rating": 5,
+      "text": "Very tidy work and friendly people."
+    },
+    {
+      "id": "R03",
+      "date": "2026-12-17",
+      "name": "Clara Diaz",
+      "rating": 2,
+      "text": "They left mulch all over my driveway."
+    },
+    {
+      "id": "R04",
+      "date": "2026-12-17",
+      "name": "Frank Lee",
+      "rating": 3,
+      "text": "The job was okay, but the crew arrived late."
+    },
+    {
+      "id": "R05",
+      "date": "2026-12-18",
+      "name": "Elena Ruiz",
+      "rating": 5,
+      "text": "Nice people, but they damaged my sprinkler."
+    }
+  ]
+}

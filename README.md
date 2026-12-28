@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Weekly Business Snapshot & Receipt Sorter](kits/weekly-business-snapshot-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly read-only / draft-only with human approval.
 - [Front Desk FAQ Answer & Handoff Helper](kits/front-desk-faq-handoff-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with human approval.
 - [Appointment Reminder & No-Show Rebooking Helper](kits/appointment-reminder-noshow-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline guardrail verifier, strictly draft-only with human approval.
 - [Morning Inbox Triage & Reply-Draft Helper](kits/morning-inbox-triage-helper/) — `$0` copy-paste Grok Bot routine + no-code LLM prompt playbook + optional offline security/triage verifier, strictly read-only & draft-only with human approval.
