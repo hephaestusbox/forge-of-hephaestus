@@ -1,0 +1,33 @@
+{
+  "label": "Example Test Data",
+  "meeting": "Willamette Coffee Roasters — Weekly Ops & Wholesale Check-In",
+  "meeting_date": "2026-12-28",
+  "attendees": [
+    "Hannah",
+    "Marcus",
+    "Priya"
+  ],
+  "contact": {
+    "email": "ops@willamette-coffee.example",
+    "phone": "(555) 010-0142"
+  },
+  "sign_off": "Willamette Coffee Roasters Ops",
+  "notes": [
+    "Morning notes: Marcus called in from (555) 010-0142; three cafes sent new orders.",
+    "Decided: Saturday roasting starts at 7 AM beginning January 2.",
+    "Agreed: Keep the current delivery days for wholesale cafes.",
+    "ACTION: Hannah will send the new cafe order form by 2026-12-30.",
+    "Marcus will check the grinder stock by Friday.",
+    "TODO: Update the payment reminder display | Owner: Priya | Due: January 4",
+    "someone should call the roaster tech at (555) 010-0177.",
+    "Hannah will update the wholesale sheet.",
+    "   -   action:   hannah WILL send the new cafe order form    by 2026-12-30   ",
+    "[OFF THE RECORD] Marcus mentioned he may leave for another job next spring.",
+    "Confidential: HR is reviewing a disciplinary warning for a weekend barista.",
+    "Priya will prepare the salary review by 2026-12-31.",
+    "Unapproved pricing: possible 12% wholesale increase in February.",
+    "Legal note: our attorney is reviewing the lease dispute.",
+    "We should try a farmers market booth sometime.",
+    "   -   MARCUS will check   the grinder stock by friday  "
+  ]
+}
