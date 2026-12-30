@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Monthly Household Bills, Renewals & Subscription Audit Routine for Grok Bot](kits/grok-bot-household-bills-subscriptions-audit/) — `$0` zero-code, plain-English copy-paste Grok Bot routine, read-only email and drafts only.
 - [Friendly Payment Reminder Drafts for Grok Bot](kits/grok-bot-payment-reminder-drafts/) — `$0`, zero-code, plain-English copy-paste Grok Bot routine, strictly drafts only.
 - [Sunday Evening Weekly Life & Schedule Prep Routine for Grok Bot](kits/grok-bot-weekly-life-schedule-prep/) — `$0` zero-code, plain-English copy-paste Grok Bot routine, read-only calendar and drafts only.
 - [4-Routine Leads, Quotes & Reviews Pack for Grok Bot](kits/grok-bot-lead-quote-followup-pack/) — `$0`, zero-code, plain-English copy-paste Grok Bot routines, strictly drafts only.
