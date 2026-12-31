@@ -3,6 +3,7 @@ Tested $0 AI &amp; automation workflow kits from @hephaestusbox (Forge of Hephae
 
 ## Kits
 
+- [Receipt Roundup for Your Bookkeeper with Grok Bot](kits/grok-bot-receipt-roundup-bookkeeper/) — `$0`, zero-code, plain-English copy-paste Grok Bot weekly routine that gathers receipts and bills from email and prepares one draft for the owner's bookkeeper, strictly drafts only.
 - [Friday Cash-Flow & Vendor Check-In Routine for Grok Bot](kits/grok-bot-friday-cashflow-vendor-checkin/) — `$0`, zero-code, plain-English copy-paste Grok Bot routine, strictly drafts only.
 - [Monthly Household Bills, Renewals & Subscription Audit Routine for Grok Bot](kits/grok-bot-household-bills-subscriptions-audit/) — `$0` zero-code, plain-English copy-paste Grok Bot routine, read-only email and drafts only.
 - [Friendly Payment Reminder Drafts for Grok Bot](kits/grok-bot-payment-reminder-drafts/) — `$0`, zero-code, plain-English copy-paste Grok Bot routine, strictly drafts only.
